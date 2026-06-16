@@ -11,7 +11,6 @@ class codecs:
 
     '''
     @author  : Brandon Paredes
-    @contact : bparedes@muniguate.com
     @desc    : Mostrar los elementos para el formulario con un html
     '''
     def loadForm(self):
@@ -26,7 +25,6 @@ class codecs:
 
     '''
     @author  : Brandon Paredes
-    @contact : bparedes@muniguate.com
     @desc    : Mostrar formulario
     '''
     def validateToken(self):
@@ -128,7 +126,6 @@ class codecs:
 
     '''
     @author  : Brandon Paredes
-    @contact : bparedes@muniguate.com
     @desc    : Mostrar formulario
     '''
     def generateToken(self):
@@ -208,7 +205,6 @@ class codecs:
 
     '''
     @author  : Brandon Paredes
-    @contact : bparedes@muniguate.com
     @desc    : Valida si ya existe la combinación entre proyecto y originador. Si no existe genera nueva abreviatura de proyecto
     '''
     def f_proyecto(self, desarrolladora, proyecto, sectorizacion, expediente, originador):
@@ -264,7 +260,6 @@ class codecs:
 
     '''
     @author  : Brandon Paredes
-    @contact : bparedes@muniguate.com
     @desc    : Extrae el primer carácter de las primeras 4 palabras del texto enviado
     '''
     def f_sectorizacion(self, sectorizacion):
@@ -284,7 +279,6 @@ class codecs:
 
     '''
     @author  : Brandon Paredes
-    @contact : bparedes@muniguate.com
     @desc    : Obtener disciplinas de una entidad
     '''
     def getDisciplinas(self):
@@ -306,7 +300,6 @@ class codecs:
 
     '''
     @author  : Brandon Paredes
-    @contact : bparedes@muniguate.com
     @desc    : Obtener niveles de una disciplina
     '''
     def getNdisciplinas(self):

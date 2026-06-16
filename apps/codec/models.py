@@ -4,7 +4,6 @@ from apps.main.models import BaseTable
 
 '''
 @author  : Brandon Paredes
-@contact : bparedes@muniguate.com
 @license : http://opensource.org/licenses/MIT  MIT License
 @version : 1.0.a
 @desc    : Catalogo para entidades municipales
@@ -23,7 +22,6 @@ class entidad_municipal(BaseTable):
 
 '''
 @author  : Brandon Paredes
-@contact : bparedes@muniguate.com
 @license : http://opensource.org/licenses/MIT  MIT License
 @version : 1.0.a
 @desc    : Catalogo de disciplinas de una entidad municipal
@@ -46,7 +44,6 @@ class disciplina(BaseTable):
 
 '''
 @author  : Brandon Paredes
-@contact : bparedes@muniguate.com
 @license : http://opensource.org/licenses/MIT  MIT License
 @version : 1.0.a
 @desc    : Catalogo de niveles para una disciplina
@@ -69,7 +66,6 @@ class nivel_disciplina(BaseTable):
 
 '''
 @author  : Brandon Paredes
-@contact : bparedes@muniguate.com
 @license : http://opensource.org/licenses/MIT  MIT License
 @version : 1.0.a
 @desc    : Maestro para generación de tokens
@@ -92,7 +88,6 @@ class mae_token(BaseTable):
 
 '''
 @author  : Brandon Paredes
-@contact : bparedes@muniguate.com
 @license : http://opensource.org/licenses/MIT  MIT License
 @version : 1.0.a
 @desc    : Detalle para generación de tokens

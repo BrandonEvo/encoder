@@ -5,7 +5,6 @@ from .models import *
 
 '''
 @author  : Brandon Paredes
-@contact : bparedes@muniguate.com
 @license : http://opensource.org/licenses/MIT  MIT License
 @version : 1.0.a
 @desc    : Entidades municipales
@@ -23,7 +22,6 @@ class admin_entidad_municipal(admin.ModelAdmin):
 
 '''
 @author  : Brandon Paredes
-@contact : bparedes@muniguate.com
 @license : http://opensource.org/licenses/MIT  MIT License
 @version : 1.0.a
 @desc    : Disciplinas para planos
@@ -41,7 +39,6 @@ class admin_disciplina(admin.ModelAdmin):
 
 '''
 @author  : Brandon Paredes
-@contact : bparedes@muniguate.com
 @license : http://opensource.org/licenses/MIT  MIT License
 @version : 1.0.a
 @desc    : Niveles de disciplinas para planos
@@ -59,7 +56,6 @@ class admin_nivel_disciplina(admin.ModelAdmin):
 
 '''
 @author  : Brandon Paredes
-@contact : bparedes@muniguate.com
 @license : http://opensource.org/licenses/MIT  MIT License
 @version : 1.0.a
 @desc    : Maestro para generación de tokens
@@ -77,7 +73,6 @@ class admin_mae_token(admin.ModelAdmin):
 
 '''
 @author  : Brandon Paredes
-@contact : bparedes@muniguate.com
 @license : http://opensource.org/licenses/MIT  MIT License
 @version : 1.0.a
 @desc    : Detalle para generación de tokens
