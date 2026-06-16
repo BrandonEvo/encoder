@@ -1,0 +1,23 @@
+{% load static %}
+<div class="w-padding m-0 w-100 h-100 {% if class %}{{ class }}{% endif %}" style="width:auto; {% if style %}{{ style }}{% endif %}"
+     {% if title %}title="{{ title }}"{% endif %}>
+    <input type="submit" class="btnF w-padding w-100 h-100 d-flex align-items-center {% if bclass %}{{ bclass }}{% endif %}"
+           {% if bstyle %} style="{{ bstyle }}"{% endif %}
+           {% if action %}onclick="{{ action }}"{% endif %}
+           {% if id %}id="btn-{{ id }}"{% endif %}
+           {% if name %}name="{{ name }}"{% else %}"btn-{{ id }}"{% endif %}>
+    {% if icon %}
+        <span class="fa fa-solid d-block p-0 m-0
+                    {% if not caption %}w-100{% endif %}
+                    {% if icon %}{{ icon }}{% endif %}"
+              style="font-size: {% if caption %}calc(1.35 + 1vw){% else %}calc(1.35em + 2.65vh){% endif %}; color: #FFFFFF;">
+      </span>
+    {% endif %}
+
+    {% if caption %}
+        <span class="w-100 text-bold d-block {% if cclass %}{{ cclass }}{% endif %}"
+              style="line-height:auto; padding: 0px 2px; font-size: calc(0.85em + 0.45vw); {% if cstyle %}{{ cstyle }}{% endif %}">
+        {{ caption }}
+      </span>
+    {% endif %}
+</div>

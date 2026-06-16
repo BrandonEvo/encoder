@@ -1,0 +1,31 @@
+<div id="{{id_div}}" {{hidden}} class="m-0 {%if class%}{{class}}{%endif%}" style="padding: 2px 1px; font-size: inherit; {%if optStyle%}{{optStyle}}{%endif%}">
+  <div class="input-group {%if group%}{{group}}{%endif%}" style="font-size: inherit;">
+
+    {% if btn %}
+    <button id="btn-{{id}}" name="btn-{{id}}" class="btn btn-muni btn-bit"  type="button" {% if btn %}onclick="{{btn}}"{%endif%}>
+      <span class="d-block fa-solid no-border fa-plus w-100 h-100" ></span>
+    </button>
+    {% endif %}
+    {% if caption %}
+    <label for="{{id}}"
+           class="cursor-pointer input-group-text d-block rounded-start bit-label h-auto text-truncate {%if spanClass%}{{spanClass}}{%endif%}"
+           style="font-size: inherit; {%if style%}{{style}}{%endif%}">
+      {{caption}}
+    </label>
+    {% endif %}
+    <select class="form-select text-bold text-truncate text-dark h-auto cursor-pointer {%if sclass%}{{sclass}}{%endif%}"
+            id="{{id}}"
+            name="{{id}}"
+            {%if value%}value="{{value}}"{%endif%}
+            {%if onChange%}onchange="{{onChange}}"{%endif%}
+            style="font-size: inherit; {%if sstyle%}{{sstyle}}{%endif%}">
+      {% for opt in opts %}
+        {% if value and value == opt.value %}
+          <option value="{{opt.value}}" selected='selected' label="{{opt.label}}" style="font-size:inherit;">{{opt.label}}</option>
+        {% else %}
+          <option value="{{opt.value}}" label="{{opt.label}}">{{opt.label}}</option>
+        {% endif %}
+      {% endfor %}
+    </select>
+  </div>
+</div>

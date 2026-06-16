@@ -1,0 +1,39 @@
+<div class="row">
+
+    <!-- <h5 style="margin: 5% 0 5% 0;">Nombramiento de carpetas y archivos</h5> -->
+
+    <div class="col-12"><input id="desarrolladora" name="desarrolladora" type="text" placeholder="Desarrolladora"></div>
+    <div class="col-8"><input  id="proyecto"       name="proyecto"       type="text" placeholder="Nombre del proyecto"></div>
+    <div class="col-4"><input  id="originador"     name="originador"     type="text" placeholder="Originador"></div>
+    <div class="col-6"><input  id="sectorizacion"  name="sectorizacion"  type="text" placeholder="Sectorización" data-toggle="tooltip" title=" Sistemas o Volúmenes en los que se dividirá el Proyecto. (Ej. Fase 1, fase 2,  construcción nueva , construcción existente)"></div>
+    <div class="col-6"><input  id="expediente"     name="expediente"     type="text" placeholder="Número de expediente" minlength="10" maxlength="10" title="(Ej. 2024000123)"></div>
+    
+    <div class="col-12">
+        <select id="entidad" name="entidad" class="form-select" onchange="javascript: cd.onChangeEntidad();">
+            <option value="" selected disabled>Entidad Municipal</option>
+            {% for option in entidades %}
+            <option value="{{ option.id }}">{{ option.descripcion }}</option>
+            {% endfor %}
+        </select>
+    </div>
+    <div class="col-12">
+        <select id="disciplina" name="disciplina" class="form-select" onchange="javascript: cd.onChangeDisciplina()">
+            <option value="" selected disabled>Disciplina</option>
+        </select>
+    </div>
+    <div class="col-12">
+        <select id="ndisciplina" name="ndisciplina" class="form-select">
+            <option value="" selected disabled>Nivel de disciplina</option>
+        </select>
+    </div>
+
+    <div class="col-6"><input  id="correlativo" name="correlativo" type="text" placeholder="Correlativo" title="Según la cantidad de planos. (Ej. 1, 2, 3)"></div>
+    <div class="col-6"><input  id="npiso"       name="npiso"       type="text" placeholder="Nivel de piso" title="(Ej. XX, N03, S01)"></div>
+    <div class="col-12"><input id="descripcion" name="descripcion" type="text" placeholder="Descripción" minlength="5" maxlength="30"></div>
+    <div class="col-6"><input  id="estado"      name="estado"      type="text" placeholder="Estado" title="(Ej. S1)"></div>
+    <div class="col-6"><input  id="version"     name="version"     type="text" placeholder="Versión" title="(Ej. V01, V2, V003)"></div>
+</div>
+
+<button type="button" class="btn btn-principal" onclick="cd.validate();" margin-top: 5%;">
+    Generar
+</button>

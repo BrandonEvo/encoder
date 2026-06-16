@@ -1,0 +1,54 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DCT</title>
+    <link rel="stylesheet" type="text/css" href="{% static 'css/bootstrap/bootstrap.min.css' %}" id="bootstrap-css">
+    <link rel="stylesheet" type="text/css" href="{% static 'fontawesomefree/css/all.min.css' %}">
+    <link rel="stylesheet" type="text/css" href="{% static 'css/sweetalert/sweetalert.min.css' %}" >
+    <link rel="stylesheet" type="text/css" href="{% static 'css/custom/initial-pro.css' %}" >
+    <link rel="stylesheet" type="text/css" href="{% static 'css/custom/index.css' %}" >
+    <link rel="stylesheet" type="text/css" href="{% static 'css/custom/tags.css' %}" >
+    <link rel="stylesheet" type="text/css" href="{% static 'css/custom/bits.css' %}" >
+    <link rel="stylesheet" type="text/css" href="{% static 'css/custom/text.css' %}" >
+    <link rel="stylesheet" type="text/css" href="{% static 'css/custom/color.css' %}">
+    <link rel="stylesheet" type="text/css" href="{% static 'css/custom/border.css' %}">
+    <link rel="stylesheet" type="text/css" href="{% static 'css/custom/class.css' %}">
+    <link rel="stylesheet" type="text/css" href="{% static 'css/custom/effects.css' %}">
+    <link rel="stylesheet" type="text/css" href="{% static 'css/apps/codec/codec.css' %}">
+    <link rel="stylesheet" type="text/css" href="{% static 'css/apps/codec/colors.css' %}">
+</head>
+
+<body onload="loadFunction()">
+    {% include 'addons/waiting_dialog.html' %}
+    <script src="{% static 'js/bootstrap/bootstrap.min.js' %}"></script>
+    <script src="{% static 'fontawesomefree/js/all.min.js' %}"></script>
+    <script src="{% static 'js/sweetalert/sweetalert.js' %}"></script>
+    <script src="{% static 'js/custom/aConstants.js' %}"></script>
+    <script src="{% static 'js/custom/aCanvas.js' %}"></script>
+    <script src="{% static 'js/custom/aTools.js' %}"></script>
+    <script src="{% static 'js/custom/aFlash.js' %}"></script>
+    <script src="{% static 'js/apps/codec/codec.js' %}"></script>
+
+
+    <div>
+
+        <img src="{% static 'img/logo_dct.png' %}" style="width: 300px; height: auto;" id="preloader">
+        <div id="homeD">
+            <div class="container_form">
+                <div class="d-flex justify-content-center align-items-center" style="margin-bottom: 2%;">
+                    <img src="{% static 'img/logo-cumple.png' %}" style="width: 50px;">
+                </div>
+                <form method="POST" autocomplete="off" action="#" enctype='multipart/form-data' id="app-form">
+                    {% csrf_token %}
+                    <div id="main-box"></div>
+                </form>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

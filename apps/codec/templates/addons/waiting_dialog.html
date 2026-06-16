@@ -1,0 +1,7 @@
+{% load static %}
+
+<div id="waiting-dialog" class="w-100 position-fixed bg-dark-400 h-100 p-4 no-border d-flex d-none justify-content-center align-items-center" style="top:0; left:0; z-index:var(--abc-wait)">
+  <div class="no-border w-25 h-25">
+    <object data="{% static 'img/loading.gif'%}" type="" class="w-100 h-100 object-fit-contain"></object>
+  </div>
+</div>

@@ -1,0 +1,26 @@
+/* Color de letra */
+.color-muni {
+    color: var(--color);
+}
+
+/* Color de fondo */
+.bg-muni {
+    background-color: var(--color);
+}
+
+/* Clases de colores */
+.verde-muni {
+    --color: #97D700;
+}
+
+.azul-muni {
+    --color: #10069F;
+}
+
+.verde-2-muni {
+    --color: #2CB877;
+}
+
+.rojo-muni {
+    --color: #DF4747;
+}

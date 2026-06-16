@@ -1,0 +1,47 @@
+<div {%if class%}class="{{class}}"{%endif%}
+     style="font-size:inherit; padding: 1px 2px 5px 2px;">
+  <div class="input-group {%if group%}{{group}}{%endif%}" style="font-size:inherit;">
+    {%if caption %}
+    <label for="{{id}}"
+           class="cursor-pointer input-group-text d-block bit-label text-truncate"
+           style="font-size: inherit; {%if style%}{{style}}{%endif%}">
+      {{caption}}
+    </label>
+    {% endif %}
+    <input {%if type%}type="{{type}}"{%else%}type='text'{%endif%}
+           id="{{id}}"
+           name="{{id}}"
+           class="form-control text-bold {%if iclass%}{{iclass}}{%endif%}"
+           {%if istyle%}style="font-size:inherit; {{istyle}}" {%endif%}
+           {%if value%}value="{{value}}" {%endif%}
+           {%if maxlength%}maxlength="{{maxlength}}"{%endif%}
+           {%if placeholder%}placeholder="{{placeholder}}"{%endif%}
+           autocomplete="off"
+           {%if min%}min="{{min}}"{%endif%}
+           {%if onChange%}onchange="{{onChange}}"{%endif%}
+           {%if max%}max="{{max}}"{%endif%}
+           {%if step%}step="{{step}}"{%endif%}
+           lang="EN"
+           {%if pattern%}pattern="{{pattern}}"{%endif%}
+           {%if datalist%}list="{{id}}-datalist"{%endif%}
+           />
+    {% if datalist %}
+      <datalist id="{{id}}-datalist">
+        {% for opt in datalist%}
+        <option value="{{opt.value}}" label="{{opt.label}}">{{opt.label}}</option>
+        {% endfor %}
+      </datalist>
+    {% endif %}
+
+    {% if btn %}
+      <button type="button"
+              id="{{id}}-btn"
+              class="btn btn-muni h-auto {%if btnClass%}{{btnClass}}{%endif%}"
+              {%if title%}title='{{title}}'{%endif%}
+              {%if btn%}onclick="{{btn}}"{%endif%} >
+
+        <span class="d-block fa-solid fa-question {%if iconBtn%}{{iconBtn}}{%endif%} w-100 p-0"></span>
+      </button>
+    {% endif %}
+  </div>
+</div>

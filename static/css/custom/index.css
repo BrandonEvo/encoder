@@ -1,0 +1,95 @@
+:root {
+  --card-header-height: 4.15em;
+  --calendar-box-height: 20.5em;
+  --calendar-control-height: 3.5em;
+
+  --abc-primary: #274c77;
+  --abc-link: #FFFFFF;
+  --abc-pink: #FFC0CB;
+  --abc-light-pink: #FFB6C1;
+  --abc-hot-pink: #FF69B4;
+  --abc-deep-pink: #FF1493;
+  --abc-transparent-pink: rgb(255, 105, 180, 0.25);
+  --abc-purple: #7B68EE;
+  --abc-text-brend: rgba(0,0,0,0.75);
+  --abc-gray-250: #dfe4eb;
+  --abc-gray-450: #a8aeb4;
+  --abc-neon-blue: #08f;
+  --abc-mesa-control: #2F4F4F;
+
+  --abc-footer-height: 5em;
+  --abc-header-height: 5em;
+
+  --abc-slide-transition: 0.65s;
+  --abc-cart-footer: 5.30em;
+  --abc-item-height: 20em;
+  --abc-item-width: 15em;
+  --abc-info-height: 12em;
+  --abc-shadow: rgba(58, 5, 55, 0.665);
+  --abc-border: #FFFFFF;
+  --abc-wait: 1300;
+  --abc-note: 13;
+  --abc-modal:13;
+  --abc-padding: 3px 2px;
+  --abc-border-radius: 13px;
+
+  --bg-blur: 4px;
+
+  --muni-verde-1:#97D700;
+  --muni-verde-2:#90EB71;
+  --muni-verde-3:#65EB8A;
+  --muni-rojo: #ED2B2A;
+  --muni-celeste: #53c6e7;
+  --muni-azul: #10069F;
+  --muni-gris: rgb(146, 146, 146);
+  --muni-blanco: #FFFFFF;
+  --muni-negro: #000000;
+
+}
+
+*,
+*::before,
+*::after {
+  margin: 0px;
+  padding: 0px;
+  font-family: 'Roboto', sans-serif !important;
+}
+
+body, html
+{
+  font-size: 9pt !important;
+}
+
+body {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+
+}
+
+a {
+  text-decoration: none;
+}
+
+table thead{
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0%;
+  margin: 0px;
+  z-index: 10;
+}
+
+.table-info {
+
+  --bs-table-active-bg:#71b6c3;
+  --bs-table-active-color: #FFFFFF;
+  --bs-table-hover-bg: #71b6c3;
+  --bs-table-hover-color: #FFFFFF;
+}
+
+.form-control::placeholder,
+.form-control::-moz-placeholder {
+  color: rgba(0,0,0,0.45);
+  opacity: 0.85;
+}

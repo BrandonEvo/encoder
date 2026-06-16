@@ -1,0 +1,208 @@
+
+input[type=number] {
+  -moz-appearance:textfield;
+  text-align: right !important;
+ }
+
+table {
+  table-layout: auto;
+  border-collapse:separate;
+  border-spacing: 0px 1px;
+}
+
+table thead{
+  position: sticky;
+  top: 0px;
+  z-index: 10;
+}
+
+.cursor-pointer {cursor: pointer !important;}
+.cursor-default {cursor: default !important;}
+
+.object-fit {
+  object-fit:scale-down;
+  object-position: center center;
+  padding: 2px;
+}
+
+.object-fit-contain{object-fit:contain;}
+.object-fit-fill{ object-fit:fill;}
+.object-fit-cover{ object-fit:cover; }
+
+.object-fit-contain,
+.object-fit-fill,
+.object-fit-cover{
+  height: auto;
+  width: 100%;
+  object-position: center center;
+}
+
+.shadow-normal {
+  filter: initial;
+  filter: drop-shadow(2px 2px 6px #000000);
+}
+
+.shadow-light {
+  filter: initial;
+  filter: drop-shadow(2px 2px 3px #000000);
+}
+
+.shadow-small {
+  filter: initial;
+  filter: drop-shadow(2px 1px 1px #000000);
+}
+
+.shadow-bold {
+  box-shadow: 5px 5px 5px 0px rgba(0,0,0,0.45);
+  filter: drop-shadow(5px 5px 5px rgba(0,0,0,0.45));
+}
+
+.img-shadow {
+ filter: drop-shadow(4px 6px 12px, white);
+}
+
+
+.img-opacity{
+  opacity:0.90;
+  filter:alpha(opacity=90); /* For IE8 and earlier */
+}
+
+/* corrige un bug en bootstrap 5 + django  */
+.form-control {
+  transition: none;
+}
+
+.vertical-middle{
+  display: flex;
+  align-items: center;
+}
+
+.li-check {
+  list-style: none;
+  font-size: 6pt;
+  padding: 1px;
+  margin: 1px;
+  font-size:10pt;
+}
+
+.li-check:before {
+  content: '✓';
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  margin-left: -1em;
+  color: var(--muni-azul) ;
+  font-weight: bolder;
+  font-size: 15pt;
+  padding:1px;
+  margin:1px;
+}
+
+.body-box {
+  max-width: 1400px;
+  margin: 0 auto !important;
+}
+
+
+/********************************
+  Contenedor flip
+*********************************/
+.flip-container {
+  background-color: transparent;
+  width: 100%;
+  height: 100%;
+  border: none;
+  perspective: 1000px;
+  --fa-animation-delay: 2s;
+  --fa-animation-duration: 2.5s;
+
+  .flip-card {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 1s;
+    transform-style: preserve-3d;
+    border:none;
+  }
+
+  &:hover .flip-card {
+    transform: rotateY(180deg);
+  }
+
+  .front,
+  .back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--abc-border-radius);
+    box-shadow: 3px 3px 6px #888888;
+  }
+
+  .front {
+    background-color: var( --muni-verde-1);
+    color: var(--muni-blanco);
+
+  }
+
+  .back {
+    background-color: var( --muni-azul);
+    color: var(--muni-blanco);
+    transform: rotateY(180deg);
+    padding: 10px;
+  }
+}
+
+
+.hover-zoom{
+  position: relative;
+  display: inline-block;
+  text-align: center;
+
+  transition: transform .2s;
+ }
+
+.hover-zoom:hover {
+  position:static;
+  transform: scale(1.5);
+}
+
+.prn-tag {
+  --prn-padding: 3px;
+  --prn-background-color: #B7B3B3;
+  height: 100%;
+  width: 100%;
+  padding: 0px;
+
+  & .card {
+    height: 100%;
+    width: 100%;
+    background-color: transparent;
+    border:0px solid transparent;
+
+    & .card-header{
+      background-color: transparent;
+      width: 100%;
+      height: 5em;
+      padding: calc(var(--prn-padding) * 2);
+      border:0px;
+      border-bottom: 2px ridge #b7b3b3;
+    }
+
+    & .card-body{
+      border:0px solid transparent;
+      margin: 0px;
+      padding: var(--prn-padding);
+      border: 0px;
+      max-height: calc(100% - 5em);
+    }
+
+    & .card-footer{
+      min-height: 3em;
+    }
+  }
+}

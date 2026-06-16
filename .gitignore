@@ -1,0 +1,37 @@
+### Python ###
+# Byte-compiled / optimized / DLL files
+
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*$py.class
+
+### Django ###
+
+*.pot
+migrations
+vols/
+vols/static
+data/
+data
+
+### Django.Python Stack ###
+
+db.sqlite3
+docker-compose.yml
+encoder/settings.py
+
+### Environment / Secrets ###
+.env
+
+### Logs ###
+*.log
+
+### Editor ###
+.DS_Store
+*.swp
+*.swo
+
+### Django pycache ###
+encoder/encoder/__pycache__/

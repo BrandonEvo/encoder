@@ -1,0 +1,67 @@
+.border-debug {border:1px solid var(--bs-red);}
+.border-solid { border-style: solid !important;}
+.border-groove { border-style:groove !important}
+.border-ridge, .border-raise{ border-style: ridge !important;}
+.border-dotted { border-style: dotted !important;}
+.border-double { border-style: double !important;}
+.border-gray {border-color: rgb(0, 0, 0); }
+.border-gray-500 { border-color: var(--bs-gray-500) !important;}
+.border-pink { border-color: var(--abc-pink) !important;}
+.border-hot-pink { border-color: var(--abc-hot-pink) !important;}
+.border-deep-pink { border-color: var(--abc-deep-pink) !important;}
+.border-purple{ border-color: var(--abc-purple) !important;}
+
+/* ----------- colores institucionales muniguate ------*/
+.border-muni-verde-1{ border-color: var(--muni-verde-1) !important;}
+.border-muni-verde-2{ border-color: var(--muni-verde-2) !important;}
+.border-muni-verde-3{ border-color: var(--muni-verde-3) !important;}
+.border-muni-rojo{ border-color: var(--muni-rojo) !important;}
+.border-muni-azul{ border-color: var(--muni-azul) !important;}
+.border-muni-celeste{ border-color: var(--muni-celeste) !important;}
+
+.border-neon-blue{ border-color: var(--abc-neon-blue) !important;}
+.border-desk{ border-color: var(--abc-border) !important;}
+
+.no-border {border: 0px none transparent !important; }
+
+.border-shadow{
+  -webkit-box-shadow: 10px 10px 18px -6px rgba(0, 0, 0, 0.5);
+     -moz-box-shadow: 10px 10px 18px -6px rgba(0, 0, 0, 0.5);
+          box-shadow: 10px 10px 18px -6px rgba(0, 0, 0, 0.5);
+}
+
+.border-inset-bold{
+  border-width: 1px !important;
+  border-style: inset !important;
+  border-color: #FFFFFF !important;
+
+          box-shadow:inset 1px 1px 6px #808080;
+  -webkit-box-shadow:inset 1px 1px 6px #808080;
+     -moz-box-shadow:inset 1px 1px 6px #808080;
+      -ms-box-shadow:inset 1px 1px 6px #808080;
+       -o-box-shadow:inset 1px 1px 6px #808080;
+}
+
+.border-inset{
+          box-shadow:inset 0.10em 0.20em 0.45em transparent;
+  -webkit-box-shadow:inset 0.10em 0.20em 0.45em transparent;
+     -moz-box-shadow:inset 0.10em 0.20em 0.45em transparent;
+      -ms-box-shadow:inset 0.10em 0.20em 0.45em transparent;
+       -o-box-shadow:inset 0.10em 0.20em 0.45em transparent;
+
+  border:1px inset #FFF !important;
+}
+
+.day-default{
+  border: 4px solid red !important;
+  font-weight: bold;
+  background-color:#FFFFFF ;
+  color: #000000!important;
+  font-size: 18pt !important;
+  line-height: 1.80 !important;
+}
+
+
+.svg-shadow{ filter: drop-shadow(0px 2px 1px #000000);}
+.svg-shadow-light{ filter: drop-shadow(0px 2px 1px #FFFFFF) !important;}
+.svg-groove{filter: drop-shadow(2px 2px 3px #888888) grayscale(60%)};
